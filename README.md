@@ -1,4 +1,4 @@
-# Şeyma Kaya
+# Seyma Kaya
 
 AI engineer. I mostly teach machines to read receipts that humans could barely read in the first place.
 
