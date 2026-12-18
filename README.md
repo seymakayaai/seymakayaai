@@ -12,7 +12,7 @@ The problems I keep coming back to:
 
 Turkish glues meaning onto words one suffix at a time, and most tokenizers respond by chopping those words into confetti. Every extra piece costs money and context window. *Çekoslovakyalılaştıramadıklarımızdanmışsınız* is one word in Turkish and a small invoice in tokens.
 
-I measured how big that "Turkish tax" actually is across GPT-4o, Gemma, Qwen and BERTurk: [turkish-tokenizer-benchmark](https://github.com/[kullanici-adi]/turkish-tokenizer-benchmark)
+I measured how big that "Turkish tax" actually is across GPT-4o, Gemma, Qwen and BERTurk: [turkish-tokenizer-benchmark](https://github.com/seymakayaai/turkish-tokenizer-benchmark)
 
 ### Tools I reach for
 
